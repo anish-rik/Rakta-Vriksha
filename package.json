@@ -1,0 +1,11 @@
+{
+  "name": "rakta-vriksha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rakta Vriksha: Multi-network blood donor platform (Course 1BCP308)",
+  "scripts": {
+    "seed:local": "node Local_Test/seed_database.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  }
+}

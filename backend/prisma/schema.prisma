@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  phone        String
+  role         String   @default("PATIENT") // PATIENT | DONOR | ADMIN
+  createdAt    DateTime @default(now())
+  donor        Donor?
+}
+
+model Donor {
+  id               String         @id @default(cuid())
+  userId           String?        @unique
+  user             User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+  name             String
+  phone            String
+  bloodGroup       String
+  area             String
+  lastDonationDate DateTime?
+  available        Boolean        @default(true)
+  verified         Boolean        @default(false)
+  networks         String         @default("[\"direct\"]") // JSON array string
+  createdAt        DateTime       @default(now())
+  matchedRequests  BloodRequest[]
+}
+
+model BloodRequest {
+  id             String    @id @default(cuid())
+  requesterName  String
+  bloodGroup     String
+  units          Int       @default(1)
+  urgency        String    @default("NORMAL") // NORMAL | HIGH | CRITICAL
+  area           String
+  hospital       String
+  networkType    String    @default("direct")
+  status         String    @default("GENERATED") // GENERATED | DONOR_FOUND | IN_PROGRESS | FULFILLED | CLOSED | CANCELLED | EXPIRED
+  matchedDonorId String?
+  matchedDonor   Donor?    @relation(fields: [matchedDonorId], references: [id], onDelete: SetNull)
+  createdAt      DateTime  @default(now())
+  expiresAt      DateTime?
+}
+
+model BloodBank {
+  id    String @id @default(cuid())
+  name  String
+  area  String
+  phone String
+  stock String @default("{}") // JSON object string
+}

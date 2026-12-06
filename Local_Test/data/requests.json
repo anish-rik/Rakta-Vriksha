@@ -1,0 +1,44 @@
+[
+  {
+    "id": "req_101",
+    "requester_name": "Rohan",
+    "blood_group": "O-",
+    "units": 2,
+    "urgency": "CRITICAL",
+    "area": "Koramangala",
+    "hospital": "St. John's Medical College Hospital",
+    "network_type": "direct",
+    "status": "GENERATED",
+    "matched_donor_id": null,
+    "created_at": "2026-12-06T10:00:00Z",
+    "expires_at": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "req_102",
+    "requester_name": "Ananya",
+    "blood_group": "B+",
+    "units": 1,
+    "urgency": "HIGH",
+    "area": "Jayanagar",
+    "hospital": "Apollo Specialty Hospital",
+    "network_type": "thalassemia_care",
+    "status": "DONOR_FOUND",
+    "matched_donor_id": "dnr_003",
+    "created_at": "2026-12-06T08:30:00Z",
+    "expires_at": "2026-12-06T14:30:00Z"
+  },
+  {
+    "id": "req_103",
+    "requester_name": "Kavita",
+    "blood_group": "A+",
+    "units": 1,
+    "urgency": "NORMAL",
+    "area": "Indiranagar",
+    "hospital": "Manipal Hospital",
+    "network_type": "direct",
+    "status": "CLOSED",
+    "matched_donor_id": "dnr_002",
+    "created_at": "2026-11-19T09:00:00Z",
+    "expires_at": "2026-11-19T18:00:00Z"
+  }
+]

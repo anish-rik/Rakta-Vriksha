@@ -1,0 +1,7 @@
+{
+  "/api/donors/search*": "/donors$1",
+  "/api/donors/:id": "/donors/:id",
+  "/api/requests": "/requests",
+  "/api/requests/:id": "/requests/:id",
+  "/api/banks": "/blood_banks"
+}

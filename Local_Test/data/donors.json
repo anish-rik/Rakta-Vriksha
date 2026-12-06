@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dnr_001",
+    "user_id": "usr_001",
+    "name": "Aarav",
+    "phone": "+919876543210",
+    "blood_group": "O-",
+    "area": "Koramangala",
+    "last_donation_date": "2026-07-15",
+    "available": true,
+    "verified": true,
+    "networks": ["direct", "thalassemia_care"]
+  },
+  {
+    "id": "dnr_002",
+    "user_id": "usr_002",
+    "name": "Meera",
+    "phone": "+919123456789",
+    "blood_group": "A+",
+    "area": "Indiranagar",
+    "last_donation_date": "2026-11-20",
+    "available": true,
+    "verified": true,
+    "networks": ["direct"]
+  },
+  {
+    "id": "dnr_003",
+    "user_id": "usr_003",
+    "name": "Vikram",
+    "phone": "+919988776655",
+    "blood_group": "B+",
+    "area": "Jayanagar",
+    "last_donation_date": "2026-05-01",
+    "available": true,
+    "verified": true,
+    "networks": ["direct", "sickle_cell_support"]
+  }
+]

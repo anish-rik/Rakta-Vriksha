@@ -1,0 +1,72 @@
+@baseUrl = http://localhost:5000/api
+
+### Health Check
+GET http://localhost:5000/health
+
+### 1. Register a new Donor
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{
+  "name": "Sanya",
+  "email": "sanya@rakta.local",
+  "password": "password123",
+  "phone": "+919845012345",
+  "role": "DONOR",
+  "blood_group": "O+",
+  "area": "Koramangala",
+  "last_donation_date": "2026-06-01",
+  "networks": ["direct"]
+}
+
+### 2. Login as Donor (Aarav)
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "aarav@rakta.local",
+  "password": "password123"
+}
+
+### 3. Search Compatible Donors (O- in Koramangala)
+GET {{baseUrl}}/donors/search?blood_group=O-&area=Koramangala
+
+### 4. Get Donor Profile & Eligibility
+GET {{baseUrl}}/donors/dnr_001
+
+### 5. Toggle Donor Availability
+PATCH {{baseUrl}}/donors/dnr_001/availability
+Content-Type: application/json
+
+{
+  "available": true
+}
+
+### 6. List All Requests
+GET {{baseUrl}}/requests
+
+### 7. Create Emergency Blood Request
+POST {{baseUrl}}/requests
+Content-Type: application/json
+
+{
+  "requester_name": "Priya",
+  "blood_group": "O-",
+  "units": 1,
+  "urgency": "CRITICAL",
+  "area": "Koramangala",
+  "hospital": "St. John's Medical College Hospital",
+  "network_type": "direct"
+}
+
+### 8. Transition Request Status (GENERATED -> DONOR_FOUND)
+PATCH {{baseUrl}}/requests/req_101/status
+Content-Type: application/json
+
+{
+  "status": "DONOR_FOUND",
+  "matched_donor_id": "dnr_001"
+}
+
+### 9. List Blood Banks (P1 Placeholder)
+GET {{baseUrl}}/banks
