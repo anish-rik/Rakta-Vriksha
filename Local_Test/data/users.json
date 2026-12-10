@@ -1,35 +1,43 @@
 [
   {
     "id": "usr_001",
-    "name": "Aarav",
+    "name": "Aarav Sharma",
     "email": "aarav@rakta.local",
     "password": "password123",
     "phone": "+919876543210",
-    "role": "DONOR"
+    "role": "DONOR",
+    "area": "Koramangala",
+    "verified": true
   },
   {
     "id": "usr_002",
-    "name": "Meera",
+    "name": "Meera Nair",
     "email": "meera@rakta.local",
     "password": "password123",
     "phone": "+919123456789",
-    "role": "DONOR"
+    "role": "DONOR",
+    "area": "Indiranagar",
+    "verified": true
   },
   {
     "id": "usr_003",
-    "name": "Vikram",
+    "name": "Vikram Rao",
     "email": "vikram@rakta.local",
     "password": "password123",
     "phone": "+919988776655",
-    "role": "DONOR"
+    "role": "DONOR",
+    "area": "Jayanagar",
+    "verified": false
   },
   {
     "id": "usr_004",
-    "name": "Rohan",
+    "name": "Rohan Verma",
     "email": "rohan@rakta.local",
     "password": "password123",
     "phone": "+919800112233",
-    "role": "PATIENT"
+    "role": "PATIENT",
+    "area": "Koramangala",
+    "verified": true
   },
   {
     "id": "usr_005",
@@ -37,6 +45,18 @@
     "email": "admin@rakta.local",
     "password": "password123",
     "phone": "+919000000001",
-    "role": "ADMIN"
+    "role": "SUPER_ADMIN",
+    "area": "Bengaluru",
+    "verified": true
+  },
+  {
+    "id": "usr_006",
+    "name": "St. Johns Bank Admin",
+    "email": "bankadmin@rakta.local",
+    "password": "password123",
+    "phone": "+918022065001",
+    "role": "BANK_ADMIN",
+    "area": "Koramangala",
+    "verified": true
   }
 ]

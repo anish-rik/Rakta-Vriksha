@@ -3,14 +3,19 @@ const {
   listRequests,
   getRequestById,
   createRequest,
-  updateRequestStatus
+  respondToRequest,
+  updateRequestStatus,
+  closeRequest
 } = require('../controllers/request.controller');
+const { optionalAuth } = require('../middleware/auth');
 
 const router = express.Router();
 
-router.get('/', listRequests);
-router.get('/:id', getRequestById);
-router.post('/', createRequest);
-router.patch('/:id/status', updateRequestStatus);
+router.get('/', optionalAuth, listRequests);
+router.get('/:id', optionalAuth, getRequestById);
+router.post('/', optionalAuth, createRequest);
+router.post('/:id/respond', optionalAuth, respondToRequest);
+router.patch('/:id/status', optionalAuth, updateRequestStatus);
+router.post('/:id/close', optionalAuth, closeRequest);
 
 module.exports = router;

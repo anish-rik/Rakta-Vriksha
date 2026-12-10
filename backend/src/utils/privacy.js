@@ -1,5 +1,7 @@
+const REVEAL_CONTACT_STATUSES = ['DONOR_FOUND', 'IN_PROGRESS', 'FULFILLED', 'CLOSED'];
+
 /**
- * Masks a phone number for privacy in public search results.
+ * Masks a phone number for privacy in public/unaccepted search results.
  * Example: "+919876543210" -> "+91 98****3210"
  */
 function maskPhone(phone) {
@@ -19,4 +21,19 @@ function maskPhone(phone) {
   return `${prefix}${firstTwo}****${lastFour}`;
 }
 
-module.exports = { maskPhone };
+/**
+ * Returns first name only for privacy in public search results.
+ */
+function maskName(fullName) {
+  if (!fullName) return '';
+  return String(fullName).trim().split(/\s+/)[0];
+}
+
+/**
+ * Contact info is revealed only once a request is DONOR_FOUND or later.
+ */
+function shouldRevealContact(status) {
+  return REVEAL_CONTACT_STATUSES.includes((status || '').toUpperCase());
+}
+
+module.exports = { maskPhone, maskName, shouldRevealContact, REVEAL_CONTACT_STATUSES };

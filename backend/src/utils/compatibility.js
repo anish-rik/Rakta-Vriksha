@@ -16,7 +16,7 @@ const COMPATIBLE_DONORS = {
 /**
  * Returns list of donor blood groups compatible with the recipient's blood group.
  */
-function getCompatibleDonorGroups(recipientBloodGroup) {
+function getCompatibleDonors(recipientBloodGroup) {
   if (!recipientBloodGroup) return [];
   const normalized = recipientBloodGroup.trim().toUpperCase();
   return COMPATIBLE_DONORS[normalized] || [];
@@ -26,12 +26,13 @@ function getCompatibleDonorGroups(recipientBloodGroup) {
  * Checks whether a donor blood group can donate to a recipient blood group.
  */
 function isCompatible(donorGroup, recipientGroup) {
-  const compatible = getCompatibleDonorGroups(recipientGroup);
+  const compatible = getCompatibleDonors(recipientGroup);
   return compatible.includes((donorGroup || '').trim().toUpperCase());
 }
 
 module.exports = {
   COMPATIBLE_DONORS,
-  getCompatibleDonorGroups,
+  getCompatibleDonors,
+  getCompatibleDonorGroups: getCompatibleDonors,
   isCompatible
 };

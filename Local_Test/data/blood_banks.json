@@ -1,34 +1,740 @@
 [
   {
     "id": "bnk_001",
-    "name": "St. John's Blood Bank",
+    "name": "St Johns Medical College Hospital",
+    "category": "PRIVATE_HOSPITAL",
     "area": "Koramangala",
-    "phone": "+918022065000",
-    "stock": {
-      "O-": 4,
-      "O+": 12,
-      "A+": 9,
-      "A-": 2,
-      "B+": 10,
-      "B-": 3,
-      "AB+": 5,
-      "AB-": 1
-    }
+    "address": "Sarjapur Road, Koramangala",
+    "phone": "08022065181 / 9986990040",
+    "stock": { "O-": 4, "O+": 12, "A+": 9, "A-": 2, "B+": 10, "B-": 3, "AB+": 5, "AB-": 1 }
   },
   {
     "id": "bnk_002",
-    "name": "Lions Blood Bank",
+    "name": "Bowring and Lady Curzon Hospitals",
+    "category": "GOVERNMENT",
+    "area": "Shivaji Nagar",
+    "address": "Shivaji Nagar",
+    "phone": "080-25327714 / 9449621169",
+    "stock": { "O-": 3, "O+": 14, "A+": 11, "A-": 2, "B+": 12, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_003",
+    "name": "Command Hospital Blood Bank",
+    "category": "GOVERNMENT",
+    "area": "Air Force Road",
+    "address": "Air Force, Air Force Road",
+    "phone": "08025369030 / 7767055336",
+    "stock": { "O-": 5, "O+": 15, "A+": 10, "A-": 3, "B+": 9, "B-": 2, "AB+": 6, "AB-": 1 }
+  },
+  {
+    "id": "bnk_004",
+    "name": "ESI Hospital Blood Bank (Rajajinagar)",
+    "category": "GOVERNMENT",
+    "area": "Rajajinagar",
+    "address": "Rajajinagar",
+    "phone": "08023013808 / 9480536351",
+    "stock": { "O-": 2, "O+": 10, "A+": 8, "A-": 1, "B+": 9, "B-": 2, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_005",
+    "name": "HAL Hospital Govt Blood bank",
+    "category": "GOVERNMENT",
+    "area": "Vimanapura",
+    "address": "Vimanapura",
+    "phone": "08022314632 / 9972399007",
+    "stock": { "O-": 2, "O+": 8, "A+": 7, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 1 }
+  },
+  {
+    "id": "bnk_006",
+    "name": "Haji Sir Ismail Sait Gosha Hospital",
+    "category": "GOVERNMENT",
+    "area": "Shivaji Nagar",
+    "address": "Shivaji Nagar",
+    "phone": "9481520707",
+    "stock": { "O-": 1, "O+": 7, "A+": 6, "A-": 1, "B+": 5, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_007",
+    "name": "Indira Gandhi Institute of Child Health Shrimaan Harnaamdas Kapoor Blood Bank",
+    "category": "GOVERNMENT",
+    "area": "Dharamaram College Post",
+    "address": "South Hospital Complex, Dharamaram College Post",
+    "phone": "08022443143 / 9448032867",
+    "stock": { "O-": 3, "O+": 9, "A+": 8, "A-": 2, "B+": 7, "B-": 2, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_008",
+    "name": "KC General Hospital Blood Bank",
+    "category": "GOVERNMENT",
+    "area": "Malleshwaram",
+    "address": "Malleshwaram",
+    "phone": "08023567673 / 9742279098",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 10, "B-": 1, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_009",
+    "name": "Kidwai Memorial Institute of Oncology Blood Bank",
+    "category": "GOVERNMENT",
+    "area": "MH Marigowda Road",
+    "address": "MH marigowda rd",
+    "phone": "08026094082 / 9986990040",
+    "stock": { "O-": 4, "O+": 16, "A+": 12, "A-": 3, "B+": 14, "B-": 3, "AB+": 5, "AB-": 2 }
+  },
+  {
+    "id": "bnk_010",
+    "name": "M/S Sir C.V.Raman General Hospital Blood Bank",
+    "category": "GOVERNMENT",
     "area": "Indiranagar",
-    "phone": "+918025281111",
-    "stock": {
-      "O-": 2,
-      "O+": 8,
-      "A+": 15,
-      "A-": 1,
-      "B+": 7,
-      "B-": 2,
-      "AB+": 4,
-      "AB-": 0
-    }
+    "address": "Sir C.V.Raman General Hospital, 1st Floor, 80 Feet Road, Indiranagar, Bangalore 560038",
+    "phone": "08025282520 / 9886012493",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 2, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_011",
+    "name": "Sanjaya Gandhi Accident Hospital Research Institute",
+    "category": "GOVERNMENT",
+    "area": "Byrasandra / Jayanagar East",
+    "address": "Jayanagar East, Byrasandra",
+    "phone": "080-26564516 / 9845527202",
+    "stock": { "O-": 4, "O+": 13, "A+": 10, "A-": 2, "B+": 11, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_012",
+    "name": "Sri Jayadeva Institute of Cardiology Blood Bank",
+    "category": "GOVERNMENT",
+    "area": "Bannerghatta Road",
+    "address": "Gurappanapaly Post, Banneraghatta Road",
+    "phone": "08026534600 / 9886812718",
+    "stock": { "O-": 5, "O+": 18, "A+": 14, "A-": 3, "B+": 13, "B-": 3, "AB+": 6, "AB-": 1 }
+  },
+  {
+    "id": "bnk_013",
+    "name": "The Superintendent Victoria Hospital Blood Bank",
+    "category": "GOVERNMENT",
+    "area": "K.R. Road",
+    "address": "K.R.Road",
+    "phone": "08026700001 / 9945036027",
+    "stock": { "O-": 4, "O+": 15, "A+": 12, "A-": 2, "B+": 14, "B-": 2, "AB+": 5, "AB-": 1 }
+  },
+  {
+    "id": "bnk_014",
+    "name": "Transfusion Medicine Centre NIMHANS",
+    "category": "GOVERNMENT",
+    "area": "Hosur Road",
+    "address": "Transfusion Medicine Cente, NIMHANS, Hosur road",
+    "phone": "0802665712 / 9448509793",
+    "stock": { "O-": 3, "O+": 12, "A+": 9, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_015",
+    "name": "Akshaya Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Rajajinagar",
+    "address": "No.968, 2nd Floor, 41st Cross, 3rd Block., Opp. E.S.I. Hospital, Rajajinagar",
+    "phone": "08023147303 / 9448084990",
+    "stock": { "O-": 2, "O+": 10, "A+": 8, "A-": 1, "B+": 9, "B-": 2, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_016",
+    "name": "Bangalore Lions Service Trust Lions Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Vasanth Nagar / Millers Road",
+    "address": "Bhagwan Mahaveer Jain Hospital, Millers Road, Vasant",
+    "phone": "08022266807 / 9845315670",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 8, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_017",
+    "name": "Bangalore Rotary TTK Blood Bank Medical Service Trust",
+    "category": "VOLUNTARY_NGO",
+    "area": "New Thippasandra / Indiranagar",
+    "address": "New Thippasandra Main Road, HAL III Stage, Thippasandra Main Road",
+    "phone": "08025287903 / 9740594251",
+    "stock": { "O-": 4, "O+": 15, "A+": 12, "A-": 3, "B+": 11, "B-": 2, "AB+": 5, "AB-": 1 }
+  },
+  {
+    "id": "bnk_018",
+    "name": "Indian Red Cross Society Karnataka Red Cross Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Race Course Road",
+    "address": "No.26, Red Cross Bhavan, Ist Floor, Race Course Road",
+    "phone": "08022268435 / 9902859859",
+    "stock": { "O-": 5, "O+": 20, "A+": 15, "A-": 3, "B+": 14, "B-": 3, "AB+": 6, "AB-": 2 }
+  },
+  {
+    "id": "bnk_019",
+    "name": "Jeeva Raksha Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Cunningham Road",
+    "address": "No.30/1, 3rd Floor, Leemans complex, Cunningham Road",
+    "phone": "080-22872199 / 9900777791",
+    "stock": { "O-": 2, "O+": 8, "A+": 7, "A-": 1, "B+": 6, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_020",
+    "name": "Karnataka Blood Bank (Run by Arogyavahini Society)",
+    "category": "VOLUNTARY_NGO",
+    "area": "N R Road",
+    "address": "No.2/524, Esterb Wing, Raja Building, 2nd Floor, N R Road, Bangalore-560002",
+    "phone": "9448113988",
+    "stock": { "O-": 1, "O+": 7, "A+": 6, "A-": 1, "B+": 5, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_021",
+    "name": "Kempegowda Medical Service Trust Millenium Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Triveni Road",
+    "address": "No.1082/9, Sreenivasa Prasanna Complex, Triveni",
+    "phone": "08023571001 / 9972111552",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_022",
+    "name": "Lions Blood Bank (Attiguppe, RPC Layout)",
+    "category": "VOLUNTARY_NGO",
+    "area": "Attiguppe / Vijayanagar",
+    "address": "NO.2925/A, PRASAD ELEGANCE, WOC ROAD, R.P.C LAYOUT, ATTIGUPPE",
+    "phone": "080-23392676 / 9845165539",
+    "stock": { "O-": 2, "O+": 10, "A+": 8, "A-": 2, "B+": 7, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_023",
+    "name": "M/s. BSK Jeevashraya Blood Centre",
+    "category": "VOLUNTARY_NGO",
+    "area": "Padmanabhanagar",
+    "address": "No: 06, 3rd Floor, 3rd Cross, Puttalingaiah Road, Padmanabhanagar, Bengaluru-560 070",
+    "phone": "08022273377 / 8296999666",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_024",
+    "name": "M/s. Hemocare Blood Centre",
+    "category": "VOLUNTARY_NGO",
+    "area": "Jigani / Anekal",
+    "address": "A Unit of Sunshine Social Service Society, Khata No: 1780/05/11/03, Ground Floor, Vijayashree Hospital Campus, APC Circle, Jigani, Anekal, Bangalore 560 105",
+    "phone": "08029566111 / 7676469828",
+    "stock": { "O-": 1, "O+": 6, "A+": 5, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_025",
+    "name": "M/s. Life Care Voluntary Blood Centre",
+    "category": "VOLUNTARY_NGO",
+    "area": "Jayanagar",
+    "address": "A Unit of Life care Trust, 6th Main Road, 4th Block Jayanagar, Opp.Jayanagar Police Station, Bangalore-560 011",
+    "phone": "08022446923 / 8123533773",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_026",
+    "name": "M/s. Lions Blood Centre Wilson Garden",
+    "category": "VOLUNTARY_NGO",
+    "area": "Wilson Garden",
+    "address": "No 02, 3rd Floor, Sriven Rag Land Mark, Near Brand Factory, Adjacent to Abhaya Hospital, Hosur main Road, Wilson Garden, Bengaluru 560 027",
+    "phone": "6366755512 / 6366755512",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_027",
+    "name": "M/s. Sri Manyatha Voluntary Blood Centre",
+    "category": "VOLUNTARY_NGO",
+    "area": "HBR Layout",
+    "address": "(A Unit of Sai Medical Service Society), 4th Floor, Palm Arcade, No 513/C, 1st Stage, 4th Block, HBR Layout, Bengaluru-560 043",
+    "phone": "08029539887 / 9980239887",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_028",
+    "name": "M/s. Suraksha Blood Centre",
+    "category": "VOLUNTARY_NGO",
+    "area": "Yadiyuru",
+    "address": "No: 87, 3rd Floor, Ramanna Plaza, S Kariyappa Road, Yadiyuru, Bengaluru-560 070",
+    "phone": "08022223313 / 9448702185",
+    "stock": { "O-": 2, "O+": 7, "A+": 6, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_029",
+    "name": "Malleshwaram Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Malleshwaram",
+    "address": "Khata No.6-20-494/20, 3rd Floor, Royal Complex, 4th cross, Sampige Road, Malleshwaram",
+    "phone": "7022426038 / 9606364411",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_030",
+    "name": "Marathahalli Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Marathahalli",
+    "address": "Site No.9 & 10, Khata No.491, 3rd Floor, Chinnapanahlli outer ring road, Next to Kalamandir, Marathahalli",
+    "phone": "080-25220521 / 9880412362",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 8, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_031",
+    "name": "Navarang Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Rajajinagar / Navarang Circle",
+    "address": "No.2953, Ist Floor, Near Navarang Circle, M.K.K",
+    "phone": "08023521233 / 9844111233",
+    "stock": { "O-": 2, "O+": 8, "A+": 7, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_032",
+    "name": "Rashtrotthana Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Kempegowda Nagar",
+    "address": "93/2, Keshava Shilpa, Ist Mn Rd, Kempegowda Nagar",
+    "phone": "08026610916 / 9480436702",
+    "stock": { "O-": 6, "O+": 22, "A+": 16, "A-": 4, "B+": 18, "B-": 4, "AB+": 7, "AB-": 2 }
+  },
+  {
+    "id": "bnk_033",
+    "name": "SK Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Old Tollgate / Vijayanagar",
+    "address": "14/1, I Floor, MESA Complex, Old Tolgate Bus St",
+    "phone": "08023103524 / 9341273805",
+    "stock": { "O-": 1, "O+": 7, "A+": 5, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_034",
+    "name": "Sanjeevini Trust Jayanagar Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Jayanagar",
+    "address": "No.1445 and 1482, 1st Floor, Vajra Complex, South End, Jayanagar 9th Block",
+    "phone": "080-26494748 / 9342171911",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_035",
+    "name": "Sri Sathya Sai Institute of Higher Medical Sciences",
+    "category": "VOLUNTARY_NGO",
+    "area": "Whitefield",
+    "address": "EPIP Area, Whitefield, Bangalore-560066",
+    "phone": "8028004710 / 9591701045",
+    "stock": { "O-": 4, "O+": 14, "A+": 11, "A-": 2, "B+": 12, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_036",
+    "name": "Sri Vinayaka Charitable Trust Jeeva Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "New Tharagupet",
+    "address": "No.83 and 84, Sharoff Basappa Commercial Complex, 2nd Main, New Tharagupet",
+    "phone": "08025990583 / 9845801539",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_037",
+    "name": "Sushrutha Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Modi Hospital Road / Basaveshwaranagar",
+    "address": "No.875, Modi Hospital Road, Near Pristine Hospital",
+    "phone": "080-23230777 / 8951853537",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_038",
+    "name": "Swamy Vivekananda Voluntary Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Bengaluru",
+    "address": "Unit of Sri. Maruthi Charitable & Educational Trust",
+    "phone": "08022224044 / 9343773931",
+    "stock": { "O-": 1, "O+": 7, "A+": 6, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_039",
+    "name": "Yelahanka Lions Blood Bank",
+    "category": "VOLUNTARY_NGO",
+    "area": "Yelahanka",
+    "address": "NO.9/D, I FLOOR, 8TH A CROSS, 16TH MAIN, YELAHANKA",
+    "phone": "9986500570",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_040",
+    "name": "Bangalore Blood Bank and Diagnostic Laboratory",
+    "category": "PRIVATE_STANDALONE",
+    "area": "Malleshwaram",
+    "address": "No: 141, 3rd Floor, Komarla Plaza, 3rd Main, 8th Cross, Margosa Road, Malleshwaram, Bengaluru - 560 003",
+    "phone": "08023347714 / 9886747992",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_041",
+    "name": "Grace Blood Bank and Laboratory",
+    "category": "PRIVATE_STANDALONE",
+    "area": "Ganganagar",
+    "address": "2, 10th Cross, Ganganagar",
+    "phone": "08023431233 / 9740330720",
+    "stock": { "O-": 1, "O+": 6, "A+": 5, "A-": 1, "B+": 5, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_042",
+    "name": "Mediscope Blood Bank",
+    "category": "PRIVATE_STANDALONE",
+    "area": "Pillanna Garden",
+    "address": "Mediscope Hospital, No.11, Pillanna Garden, 3rd stage, Bangalore",
+    "phone": "08025466554 / 9945666554",
+    "stock": { "O-": 1, "O+": 7, "A+": 5, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_043",
+    "name": "Unique Blood Bank Diagnostic Centre",
+    "category": "PRIVATE_STANDALONE",
+    "area": "City Market Square",
+    "address": "S.L.N.Complex, City Market Square",
+    "phone": "026700685 / 9448216553",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_044",
+    "name": "Apollo Hospital Blood Bank (Sheshadripuram)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Sheshadripuram",
+    "address": "No.01, Old No.28, Plat Form Road, Near Mantri Mall, Sheshadripuram",
+    "phone": "080-26304050 / 9945683872",
+    "stock": { "O-": 4, "O+": 12, "A+": 10, "A-": 2, "B+": 9, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_045",
+    "name": "Apollo Hospitals (Bannerghatta Road)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Bannerghatta Road",
+    "address": "154/11, Opp.I.I.M, Bannerghatta Road",
+    "phone": "08026304050 / 9845926164",
+    "stock": { "O-": 5, "O+": 14, "A+": 12, "A-": 3, "B+": 11, "B-": 2, "AB+": 5, "AB-": 1 }
+  },
+  {
+    "id": "bnk_046",
+    "name": "BGS Global Hospitals",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Kengeri",
+    "address": "No. 67, Uttarahalli Road, Kengeri",
+    "phone": "08026255555 / 9535408623",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_047",
+    "name": "Bangalore Baptist Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Hebbal",
+    "address": "Bellary Road, Hebbal",
+    "phone": "08022024324 / 9480424340",
+    "stock": { "O-": 3, "O+": 12, "A+": 9, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_048",
+    "name": "Columbia Asia Hospital Blood Bank (Sarjapur Road)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Sarjapur Road / Iblur",
+    "address": "No.46/2, Ambalipura, Ibulur Junction, Sarjapura Road",
+    "phone": "9513442327 / 9972159776",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_049",
+    "name": "Columbia Asia Hospital Blood Bank (Whitefield/Varthur)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Whitefield / Varthur",
+    "address": "SY.NO. 10P AND 12P, RAMAGONDANAHALLI, VARTHUR HOBLI",
+    "phone": "080-61656666 / 9611150541",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 8, "B-": 1, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_050",
+    "name": "Columbia Asia Referral Hospital (Yeshwanthpur)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Yeshwanthpur",
+    "address": "Yeshwanthpur",
+    "phone": "08039898969 / 9972461925",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 2, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_051",
+    "name": "Dr B R Ambedkar Medical College Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Kadugondanahalli",
+    "address": "K.R.Halli, Kadugondanahalli",
+    "phone": "08025463442 / 9980155789",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_052",
+    "name": "Fortis Hospital Pvt Ltd (Bannerghatta Road)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Bannerghatta Road",
+    "address": "Bannerghatta Road",
+    "phone": "08066214055 / 9341960717",
+    "stock": { "O-": 4, "O+": 13, "A+": 11, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_053",
+    "name": "Fortis Hospital Pvt Ltd (Cunningham Road)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Cunningham Road",
+    "address": "No.14, Cunningham Road",
+    "phone": "08041994515 / 9845438200",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_054",
+    "name": "Harsha Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Sondekoppa Circle / Nelamangala",
+    "address": "No. 193/4, Byraveshwaranagar, Sondekoppa Circle",
+    "phone": "08027723695 / 9483222666",
+    "stock": { "O-": 1, "O+": 6, "A+": 5, "A-": 1, "B+": 5, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_055",
+    "name": "HealthCare Global Enterprises (HCG) Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Sampangiram Nagar",
+    "address": "No.8, P.Kalinga Rao Road, Sampangiram Nagar",
+    "phone": "08040206121 / 9844953958",
+    "stock": { "O-": 4, "O+": 12, "A+": 10, "A-": 2, "B+": 11, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_056",
+    "name": "Hosmat Hospital Unit of Phisicare Services PvtLtd",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Magrath Road / Richmond Road",
+    "address": "No.45, Magrath Road, Off.Richmond Road",
+    "phone": "08025593796 / 9845233201",
+    "stock": { "O-": 2, "O+": 8, "A+": 7, "A-": 1, "B+": 7, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_057",
+    "name": "KIMS Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Visveshwarapuram / K.R. Road",
+    "address": "K.R.Road, Visveshwarapuram, Near Makkala Koota Bus Stop",
+    "phone": "8026678967 / 9731899880",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_058",
+    "name": "M S Ramaiah Medical Teaching Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Gokul Extension / Mathikere",
+    "address": "Gokul Extension",
+    "phone": "08022183100 / 9845120603",
+    "stock": { "O-": 4, "O+": 14, "A+": 11, "A-": 2, "B+": 12, "B-": 2, "AB+": 5, "AB-": 1 }
+  },
+  {
+    "id": "bnk_059",
+    "name": "M/S Aster CMI Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Hebbal / Sahakar Nagar",
+    "address": "Aster CMI Hospital, No.43/2, Sahakar nagar, Hebbal",
+    "phone": "080-43430100 / 9844844708",
+    "stock": { "O-": 4, "O+": 12, "A+": 10, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_060",
+    "name": "M/S East Point Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Bidarahalli / Virgonagar",
+    "address": "East Point College of medical Sciences and Hospital, Jnana Prabha Campus, Bidarahalli, Virgonagar",
+    "phone": "080-28472 999 / 8277313136",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_061",
+    "name": "M/s Akash Institute of Medical Sciences & Research Centre Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Devanahalli",
+    "address": "sy.No.70/1, prasannahalli Road, Devanahalli Taluk, Bangalore Rural District",
+    "phone": "080-71159988 / 9739303690",
+    "stock": { "O-": 2, "O+": 7, "A+": 6, "A-": 1, "B+": 6, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_062",
+    "name": "M/s. BGS Global Institute of Medical Sciences & Hospital Blood Centre",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Kengeri",
+    "address": "Uttarahalli Main Road, Kengeri, Bengaluru-560 060",
+    "phone": "08026984818 / 9986829482",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_063",
+    "name": "M/s. Sparsh Super Speciality Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Yeshwanthpur",
+    "address": "2nd Floor, 4/1, Tumkur Road, Yeswanthpur, Bengaluru 560 022",
+    "phone": "08045108195 / 9449620831",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 8, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_064",
+    "name": "M/s. St. Theresa's Hospital Blood Center",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Rajajinagar",
+    "address": "Rajajinagar 1st Block, Bengaluru-560 010",
+    "phone": "08029507979 / 9082976512",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_065",
+    "name": "MVJ Medical College and Research Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Hoskote",
+    "address": "Dandupalya, Kolathur Post, NH-4, Hoskote",
+    "phone": "08027931473 / 8277313136",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_066",
+    "name": "Mallya Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Vittal Mallya Road",
+    "address": "No.2, Vittal Mallya Road",
+    "phone": "08022277979 / 9845043017",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 8, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_067",
+    "name": "Manipal Hospital Transfusion Services",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "HAL Airport Road",
+    "address": "No.98, Rustombagh, HAL Airport Road",
+    "phone": "08025024357 / 9845768593",
+    "stock": { "O-": 5, "O+": 16, "A+": 13, "A-": 3, "B+": 12, "B-": 2, "AB+": 5, "AB-": 1 }
+  },
+  {
+    "id": "bnk_068",
+    "name": "Narayana Hrudayalaya Blood Centre",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Bommasandra / Anekal",
+    "address": "24P, Attibele Hobli, Bommasandra Industrial Area, Anekal, Bangalore-99",
+    "phone": "08027835000 / 9901200440",
+    "stock": { "O-": 6, "O+": 20, "A+": 15, "A-": 4, "B+": 16, "B-": 3, "AB+": 6, "AB-": 2 }
+  },
+  {
+    "id": "bnk_069",
+    "name": "Rajarajeshwari Medical College Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Mysore Road / New Guddadahalli",
+    "address": "5th cross, Mysore Road, New Guddadahalli, Bangalore",
+    "phone": "065666768 / 9845128072",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_070",
+    "name": "SSNMC Super specialty Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Rajarajeshwarinagar",
+    "address": "No.8, Ideal Homes, Rajarajeshwarinagar",
+    "phone": "080-67666766 / 9597957848",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_071",
+    "name": "Sagar Blood Bank Sagar Hospitals",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Banashankari / Kumaraswamy Layout",
+    "address": "Unit of Sagar Health care and Diagnostic Services",
+    "phone": "08042999177 / 9591991888",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_072",
+    "name": "Sagar Hospital (Jayanagar)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Jayanagar",
+    "address": "44/54, 30th Cross, Tilak Nagar, Jayanagar Extension",
+    "phone": "08026536712 / 9591991883",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 9, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_073",
+    "name": "Sakra World Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Bellandur / Devarabeesanahalli",
+    "address": "S.No. 52/2 & 52/3, Devarabeesanahalli, Varthur Hobli, Bellandur Post",
+    "phone": "08049694916 / 7259003589",
+    "stock": { "O-": 4, "O+": 12, "A+": 10, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_074",
+    "name": "Sapthagiri Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Hesaraghatta Main Road",
+    "address": "No.15, Chikkasandra, Hesaraghatta Main Road",
+    "phone": "08022791638 / 9986500570",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_075",
+    "name": "Sparsh Hospital Blood Centre (Rajarajeshwarinagar)",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Rajarajeshwarinagar",
+    "address": "Ground Floor, No: 08, Ideal Homes, HBCS Layout, Rajarajeshwarinagar, Bengaluru-560 098",
+    "phone": "08067666766 / 9513466057",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_076",
+    "name": "Sri. Shankar Cancer Hospital and Research Centre",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Basavanagudi",
+    "address": "shankar mutt premises, 1st cross, shankarapuram, basavanagudi, Bangalore-04",
+    "phone": "8026981074 / 8197664924",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 10, "B-": 2, "AB+": 4, "AB-": 1 }
+  },
+  {
+    "id": "bnk_077",
+    "name": "St Marthas Hospital",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Nrupatunga Road",
+    "address": "Nrupatunga Road",
+    "phone": "08022275081 / 9686452704",
+    "stock": { "O-": 3, "O+": 10, "A+": 8, "A-": 2, "B+": 9, "B-": 1, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_078",
+    "name": "St Philomenas Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Viveknagar",
+    "address": "No.4 campbell Road, Viveknagar P O",
+    "phone": "08040164348 / 9916065305",
+    "stock": { "O-": 3, "O+": 11, "A+": 9, "A-": 2, "B+": 9, "B-": 2, "AB+": 3, "AB-": 1 }
+  },
+  {
+    "id": "bnk_079",
+    "name": "The Oxford Medical College Hospital Blood Bank and Research Centre",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Attibele",
+    "address": "Yadavanahalli, Attibele (Hobli), Anekal Taluk, Bangalore -562 107",
+    "phone": "08030847115 / 9980328064",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_080",
+    "name": "Veerayoga Institute of Medical Sciences Speciality Hospitals",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Marathahalli",
+    "address": "No. 88, Marathhalli, Outer Ring Road",
+    "phone": "08042698000 / 9845453875",
+    "stock": { "O-": 2, "O+": 9, "A+": 7, "A-": 1, "B+": 8, "B-": 1, "AB+": 3, "AB-": 0 }
+  },
+  {
+    "id": "bnk_081",
+    "name": "Vijayanagar Hospital Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Vijayanagar",
+    "address": "No. 27, 17th Cross, M.C. Layout, Vijayanagar",
+    "phone": "08023358800 / 9901155344",
+    "stock": { "O-": 2, "O+": 8, "A+": 6, "A-": 1, "B+": 7, "B-": 1, "AB+": 2, "AB-": 0 }
+  },
+  {
+    "id": "bnk_082",
+    "name": "Vydehi Institute of Medical Sciences Blood Bank",
+    "category": "PRIVATE_HOSPITAL",
+    "area": "Whitefield",
+    "address": "#EPIP AREA, 06 WHITE FIELD, Bangalore-66",
+    "phone": "08028410874 / 9538318128",
+    "stock": { "O-": 4, "O+": 13, "A+": 10, "A-": 2, "B+": 11, "B-": 2, "AB+": 4, "AB-": 1 }
   }
 ]

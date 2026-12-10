@@ -8,52 +8,98 @@ datasource db {
 }
 
 model User {
-  id           String   @id @default(cuid())
+  id           String        @id @default(cuid())
   name         String
-  email        String   @unique
+  email        String?       @unique
+  phone        String        @unique
   passwordHash String
-  phone        String
-  role         String   @default("PATIENT") // PATIENT | DONOR | ADMIN
-  createdAt    DateTime @default(now())
-  donor        Donor?
+  role         String        @default("PATIENT") // PATIENT | DONOR | BANK_ADMIN | SUPER_ADMIN
+  area         String        @default("")
+  verified     Boolean       @default(false)
+  createdAt    DateTime      @default(now())
+  donorProfile DonorProfile?
+  requests     BloodRequest[] @relation("RequesterRequests")
+  managedBanks BloodBank[]   @relation("BankAdmin")
 }
 
-model Donor {
-  id               String         @id @default(cuid())
-  userId           String?        @unique
-  user             User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
-  name             String
-  phone            String
+model DonorProfile {
+  id               String            @id @default(cuid())
+  userId           String            @unique
+  user             User              @relation(fields: [userId], references: [id], onDelete: Cascade)
   bloodGroup       String
-  area             String
   lastDonationDate DateTime?
-  available        Boolean        @default(true)
-  verified         Boolean        @default(false)
-  networks         String         @default("[\"direct\"]") // JSON array string
-  createdAt        DateTime       @default(now())
-  matchedRequests  BloodRequest[]
+  available        Boolean           @default(true)
+  networks         String            @default("[\"DIRECT\"]") // JSON array string
+  createdAt        DateTime          @default(now())
+  matchedRequests  BloodRequest[]    @relation("MatchedDonorRequests")
+  responses        RequestResponse[]
+  donations        DonationRecord[]
 }
 
 model BloodRequest {
-  id             String    @id @default(cuid())
+  id             String            @id @default(cuid())
+  requesterId    String?
+  requester      User?             @relation("RequesterRequests", fields: [requesterId], references: [id], onDelete: SetNull)
   requesterName  String
   bloodGroup     String
-  units          Int       @default(1)
-  urgency        String    @default("NORMAL") // NORMAL | HIGH | CRITICAL
+  units          Int               @default(1)
+  urgency        String            @default("NORMAL") // NORMAL | URGENT | CRITICAL
   area           String
   hospital       String
-  networkType    String    @default("direct")
-  status         String    @default("GENERATED") // GENERATED | DONOR_FOUND | IN_PROGRESS | FULFILLED | CLOSED | CANCELLED | EXPIRED
+  networkType    String            @default("DIRECT") // DIRECT | BANK | DISEASE | THALASSEMIA | SICKLE_CELL
+  status         String            @default("GENERATED") // GENERATED | DONOR_FOUND | IN_PROGRESS | FULFILLED | CLOSED | EXPIRED | CANCELLED
   matchedDonorId String?
-  matchedDonor   Donor?    @relation(fields: [matchedDonorId], references: [id], onDelete: SetNull)
-  createdAt      DateTime  @default(now())
+  matchedDonor   DonorProfile?     @relation("MatchedDonorRequests", fields: [matchedDonorId], references: [id], onDelete: SetNull)
+  bloodBankId    String?
+  bloodBank      BloodBank?        @relation(fields: [bloodBankId], references: [id], onDelete: SetNull)
+  escalated      Boolean           @default(false)
+  isRecurring    Boolean           @default(false)
+  recurrenceDays Int?
+  createdAt      DateTime          @default(now())
   expiresAt      DateTime?
+  responses      RequestResponse[]
+  donations      DonationRecord[]
+}
+
+model RequestResponse {
+  id          String       @id @default(cuid())
+  requestId   String
+  request     BloodRequest @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  responderId String
+  responder   DonorProfile @relation(fields: [responderId], references: [id], onDelete: Cascade)
+  decision    String       // ACCEPTED | DECLINED
+  respondedAt DateTime     @default(now())
+}
+
+model DonationRecord {
+  id        String       @id @default(cuid())
+  donorId   String
+  donor     DonorProfile @relation(fields: [donorId], references: [id], onDelete: Cascade)
+  requestId String
+  request   BloodRequest @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  donatedAt DateTime     @default(now())
 }
 
 model BloodBank {
-  id    String @id @default(cuid())
-  name  String
-  area  String
-  phone String
-  stock String @default("{}") // JSON object string
+  id        String         @id @default(cuid())
+  name      String
+  area      String
+  phone     String
+  adminId   String?
+  admin     User?          @relation("BankAdmin", fields: [adminId], references: [id], onDelete: SetNull)
+  verified  Boolean        @default(false)
+  createdAt DateTime       @default(now())
+  stock     StockEntry[]
+  requests  BloodRequest[]
+}
+
+model StockEntry {
+  id        String    @id @default(cuid())
+  bankId    String
+  bank      BloodBank @relation(fields: [bankId], references: [id], onDelete: Cascade)
+  bloodGroup String
+  units     Int       @default(0)
+  updatedAt DateTime  @updatedAt
+
+  @@unique([bankId, bloodGroup])
 }
